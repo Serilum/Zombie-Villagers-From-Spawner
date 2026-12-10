@@ -1,7 +1,7 @@
 package com.serilum.zombievillagersfromspawner;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.zombievillagersfromspawner.forge.config.IntegrateForgeConfig;
 import com.serilum.zombievillagersfromspawner.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
